@@ -1,0 +1,116 @@
+/* Configuração de Cores e Variáveis (Tema Escuro/Premium) */
+:root {
+  --bg-dark: #0a0e14;
+  --card-navy: #161b22;
+  --accent-blue: #58a6ff;
+  --btn-hover: #1f6feb;
+  --text-main: #f0f6fc;
+  --text-muted: #8b949e;
+  --border-color: #30363d;
+}
+
+/* Estilo Geral da Página */
+body {
+  background-color: var(--bg-dark);
+  color: var(--text-main);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+/* Container Centralizador */
+.container {
+  width: 100%;
+  max-width: 800px;
+}
+
+/* Estilo dos Blocos/Cards */
+.card {
+  background-color: var(--card-navy);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+h2, h3 { 
+  color: #ffffff; 
+  margin-top: 0; 
+}
+
+/* Inputs e Seletores */
+input, select {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  background-color: var(--bg-dark);
+  border: 1px solid var(--border-color);
+  color: white;
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+
+/* Botões */
+button {
+  background-color: var(--accent-blue);
+  color: #000;
+  font-weight: bold;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  width: 100%;
+}
+
+button:hover { 
+  background-color: var(--btn-hover); 
+  color: white; 
+}
+
+/* Grid dos Indicadores Financeiros */
+.grid-status {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 15px;
+}
+
+.status-item {
+  background: #21262d;
+  padding: 15px;
+  border-radius: 6px;
+  border-left: 4px solid var(--accent-blue);
+}
+
+.status-val { 
+  font-size: 1.3rem; 
+  font-weight: bold; 
+  margin-top: 5px; 
+}
+
+/* Lista de Despesas */
+.expense-list { 
+  list-style: none; 
+  padding: 0; 
+}
+
+.expense-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px;
+  border-bottom: 1px solid var(--border-color);
+  align-items: center;
+}
+
+/* Botão de Excluir */
+.btn-del { 
+  width: auto; 
+  padding: 6px 12px; 
+  background-color: #f85149; 
+  color: white;
+}
+
+.btn-del:hover {
+  background-color: #da3633;
+}
